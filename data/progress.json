@@ -1,8 +1,10 @@
 {
-  "currentId": 12,
-  "completed": [],
+  "currentId": 13,
+  "completed": [
+    12
+  ],
   "notes": {},
-  "lastActivityAt": null,
-  "streak": 0,
-  "longestStreak": 0
+  "lastActivityAt": "2026-12-16T16:39:15.856Z",
+  "streak": 1,
+  "longestStreak": 1
 }
